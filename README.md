@@ -1,4 +1,4 @@
-# Engineering 1 Cohort 3 Group 5
+# Engineering 1 Cohort 3 Group 2, Assessment 2
 
 ### PDF Documents
 
@@ -14,33 +14,20 @@
 
 ### Executable: [Jar File](Documentation/en1-goose-game-1.0.0.jar)
 
-### Repository: https://github.com/Engineering-1-Cohort-3-Group-5/Eng1C3G5.github.io/tree/main
+### Repository: https://github.com/ThomasMitton/eng1-part2/
 
 
 ## Additional Material
 
+I'm keeping this bit in as an example: (change to ours)
 ### Question 3: Architecture Diagrams
 [Architecture Diagrams PDF](./ArchitectureOldDiagrams.pdf)
 
 ### Question 5: Risk Matrix
-
+this bit too:
 <img width="508" height="124" alt="image" src="https://github.com/user-attachments/assets/239f173b-36b6-45a5-8813-d8cbf6abe422" />
 
+and also this bit:
 ### Question 4: Weekly Plans
 #### Week 1 Project Plan
 ![Week 1 Project Plan](ganttDiagrams/Week1Gantt.svg)
-
-#### Week 2 Project Plan
-![Week 2 Project Plan](ganttDiagrams/Week2Gantt.svg)
-
-#### Week 3 Project Plan
-![Week 3 Project Plan](ganttDiagrams/Week3Gantt.svg)
-
-#### Week 4 Project Plan
-![Week 4 Project Plan](ganttDiagrams/Week4Gantt.svg)
-
-#### Week 5 Project Plan
-![Week 5 Project Plan](ganttDiagrams/Week5Gantt.svg)
-
-#### Week 6 Project Plan
-![Week 6 Project Plan](ganttDiagrams/Week6Gantt.svg)
